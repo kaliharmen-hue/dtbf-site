@@ -784,7 +784,9 @@ main {
 
 @media (min-width: 901px) {
   .journal-hero__intro {
-    margin-inline-start: calc(var(--site-content-outer-gutter) - var(--page-gutter));
+    margin-inline-start: calc(
+      var(--site-content-outer-gutter) + var(--site-content-inset) - var(--page-gutter)
+    );
   }
 }
 

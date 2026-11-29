@@ -18,8 +18,7 @@
   object-fit: contain;
 }
 
-/* Full-width About story with the same outer gutter as Home. The story is
-   split at the transition into employed work, rather than one long column. */
+/* Full-width story background with the content aligned to the text rail. */
 .section.about-section--story {
   width: 100%;
   margin: 0;
@@ -132,6 +131,16 @@
 
 .about-section--final > .about-copy {
   grid-area: copy;
+}
+
+@media (min-width: 901px) {
+  .section.about-section--story {
+    padding-inline: calc(var(--site-content-outer-gutter) + var(--site-content-inset));
+  }
+
+  .section.two-column.about-section--final {
+    padding-inline: var(--site-content-inset);
+  }
 }
 
 /* On desktop the portrait should fill its image column rather than sitting

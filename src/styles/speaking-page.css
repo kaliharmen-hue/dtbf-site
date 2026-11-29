@@ -47,7 +47,7 @@
 .speaking-intro,
 .speaking-topics,
 .form-section.speaking-enquiry {
-  width: min(var(--site-content-max), calc(100% - 2 * var(--page-gutter)));
+  width: min(var(--site-content-max), calc(100% - 2 * var(--site-content-outer-gutter)));
 }
 
 .speaking-intro {
@@ -228,6 +228,18 @@
 
 .speaking-enquiry__form > .button {
   justify-self: start;
+}
+
+@media (min-width: 901px) {
+  .speaking-intro,
+  .speaking-topics,
+  .form-section.speaking-enquiry {
+    padding-inline: var(--site-content-inset);
+  }
+
+  .speaking-audience {
+    padding-inline: calc(var(--site-content-outer-gutter) + var(--site-content-inset));
+  }
 }
 
 @media (min-width: 701px) and (max-width: 1000px) {

@@ -27,6 +27,13 @@
   );
 }
 
+@media (min-width: 901px) {
+  .section.journal-themes-section,
+  .section.journal-index-section {
+    padding-inline: var(--site-content-inset);
+  }
+}
+
 @media (max-width: 640px) {
   .section.journal-themes-section,
   .section.journal-index-section {

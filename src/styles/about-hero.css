@@ -90,10 +90,6 @@
     transform: translateX(-50%);
     pointer-events: none;
   }
-
-  .about-intro {
-    width: min(var(--site-content-max), calc(100% - 2 * var(--site-content-outer-gutter)));
-  }
 }
 
 /* Keep the desktop panel close to its text while preserving the hero and
@@ -108,7 +104,7 @@
   }
 
   .about-intro {
-    width: min(var(--site-content-max), calc(100% - 2 * var(--site-content-outer-gutter)));
+    padding-inline: var(--site-content-inset);
   }
 
   .about-intro .about-copy {

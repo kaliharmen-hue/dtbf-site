@@ -13,6 +13,7 @@ const {
   pageClass = "",
   noindex = false,
   schema = null,
+  additionalSchema = [],
   ogType = "website",
   ogImage = shareImageAsset,
   ogImageAlt = "Kali Harmen and Dare to Break Free"
@@ -37,7 +38,7 @@ const defaultSchema = [
     url: new URL(withBase("about/"), Astro.site).href
   }
 ];
-const jsonLd = JSON.stringify(schema ?? defaultSchema).replaceAll("<", "\\u003c");
+const jsonLd = JSON.stringify(schema ?? [...defaultSchema, ...additionalSchema]).replaceAll("<", "\\u003c");
 const navItems = [
   { href: withBase(), label: "Home" },
   { href: withBase("work-with-me/"), label: "Work With Me" },

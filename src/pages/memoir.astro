@@ -1,13 +1,25 @@
 ---
 import { Image } from "astro:assets";
 import BaseLayout from "../layouts/BaseLayout.astro";
-import bookCoverImage from "../assets/memoir-book.png";
+import bookCoverImage from "../../public/assets/Dare to Break Free by Kali Harmen.png";
 import "../styles/book-page.css";
+
+const bookCoverAlt = "Dare to Break Free: Drugs, Sex & Serendipity, a memoir by Kali Harmen";
+const bookSchema = {
+  "@context": "https://schema.org",
+  "@type": "Book",
+  name: "Dare to Break Free: Drugs, Sex & Serendipity",
+  author: { "@type": "Person", name: "Kali Harmen" },
+  image: new URL(bookCoverImage.src, Astro.site).href
+};
 ---
 
 <BaseLayout
   title="Dare to Break Free: Drugs, Sex & Serendipity | Kali Harmen"
   description="In Dare to Break Free: Drugs, Sex & Serendipity, Kali Harmen writes about addiction, sex work, survival and the complicated business of rebuilding a life."
+  ogImage={bookCoverImage}
+  ogImageAlt={bookCoverAlt}
+  additionalSchema={[bookSchema]}
 >
   <section class="book-page" aria-labelledby="book-title">
     <div class="book-page__inner">
@@ -19,7 +31,7 @@ import "../styles/book-page.css";
         <figure class="book-page__cover">
         <Image
           src={bookCoverImage}
-          alt="Cover of Dare to Break Free by Kali Harmen"
+          alt={bookCoverAlt}
           widths={[320, 480, 640, 800]}
           sizes="(max-width: 760px) 70vw, 32vw"
           format="webp"

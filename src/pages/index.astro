@@ -11,7 +11,7 @@ import mobileHeroImage from "../assets/mobile-hero-dtbf.png";
 import workWithMeImage from "../assets/card-work-with-me.jpg";
 import journalImage from "../assets/card-read-the-journal.png";
 import speakingImage from "../assets/card-speaking.jpg";
-import bookCoverImage from "../assets/memoir-book.png";
+import bookCoverImage from "../../public/assets/Dare to Break Free by Kali Harmen.png";
 import definitionImage from "../assets/dtbf-definition.jpg";
 
 const posts = (await getCollection("blog"))
@@ -124,7 +124,7 @@ const mobileHero = await getImage({
     <div class="image-placeholder book-image">
       <Image
         src={bookCoverImage}
-        alt="Dare to Break Free memoir"
+        alt="Dare to Break Free: Drugs, Sex & Serendipity, a memoir by Kali Harmen"
         widths={[280, 560, 840]}
         sizes="240px"
         format="webp"

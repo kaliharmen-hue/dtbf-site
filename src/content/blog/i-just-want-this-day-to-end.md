@@ -55,8 +55,6 @@ There are plenty of self-care practices I could rattle off here, but that’s no
 
 And then there’s connecting to something greater. You don’t have to be religious or ‘spiritual’ for this one. The idea of handing over some of what you’re carrying to something bigger than yourself appears in programmes such as Alcoholics Anonymous, and I can understand why. Sometimes just allowing yourself to feel that there is a greater force supporting you, and that you don’t have to figure out your entire life right now, can take some of the pressure off.
 
-Because you can’t figure it all out right now anyway.
-
 Whatever helps you reconnect with yourself, and perhaps with something greater than yourself too, can give you some distance from that narrow brain lie.
 
 Because how you are feeling now is not permanent.

@@ -27,9 +27,9 @@ There is, to me, a difference here between someone who’s just letting life hap
 
 I wanted to acknowledge those different aspects of why life can get hard for periods. Of course, there are so many more, and that’s not really what this is meant to be about.
 
-This is more to speak to those who are in a rough patch, because whenever I’ve been there, slogging through with no energy, feeling burnt out, my brain latches on to: this is how life is now.
+This is more to speak to those who are in a rough patch, because whenever I’ve been there, slogging through with no energy, feeling burnt out, my brain latches on to: *this is how life is now.*
 
-Which is terrifying in itself, because I look ahead and think, but I’m barely scraping through this week. How the fuck am I going to manage at this level of depletion for the rest of my life?
+Which is terrifying in itself, because I look ahead and think, *but I’m barely scraping through this week. How the fuck am I going to manage at this level of depletion for the rest of my life?*
 
 I know my brain can’t be trusted at times like this. A tired brain can compress everything down and come up with a very narrow conclusion, and if we believe that conclusion, that this is permanent, then suddenly it doesn’t feel like there are many options left. Sometimes that can narrow even further into one circulating thought and, if you’ve ever been there, you’ll know what I mean.
 
@@ -43,13 +43,13 @@ Then something has lifted. Or I’ve managed to push something forward despite t
 
 This blog is a real-life example of that, as I started this having one of those weeks, and I’m ending it in a very different place.
 
-For me, I do believe when I go through periods like this, my body is trying to tell me something, because there is something I’m doing, something I’m ignoring, or something in my life isn’t right and I need to pull up my big girl pants and do that difficult thing I’m avoiding. Often that message is something like: Life has got in the way, please come back to me. I need to feel connected to you.
+For me, I do believe when I go through periods like this, my body is trying to tell me something, because there is something I’m doing, something I’m ignoring, or something in my life isn’t right and I need to pull up my big girl pants and do that difficult thing I’m avoiding. Often that message is something like: *Life has got in the way, please come back to me. I need to feel connected to you.*
 
 Although, just to be clear, it doesn’t actually say it like that.
 
 This is what I’ve come to realise, and it’s what I’ve seen in others too. We can get so incredibly disconnected from ourselves, and that can be a very lonely place.
 
-So what does getting connected with ourselves even mean? Maybe it starts with some gentleness in our thoughts. It’s okay. I’ll be okay. Let’s just focus on one thing at a time. Something to calm the stressed, worn-thin brain.
+So what does getting connected with ourselves even mean? Maybe it starts with some gentleness in our thoughts. *It’s okay. I’ll be okay. Let’s just focus on one thing at a time.* Something to calm the stressed, worn-thin brain.
 
 There are plenty of self-care practices I could rattle off here, but that’s not really the point. Think more about soothing and consoling yourself. Treating yourself as someone who matters, even if it feels like no one else is treating you as if you do.
 

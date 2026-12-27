@@ -10,6 +10,8 @@ tags:
   - healing
   - family
   - nervous system dysregulation
+coverImage: "/assets/my-story-didnt-make-sense-to-me.webp"
+coverAlt: "Kali Harmen reading a copy of her memoir Dare to Break Free while sitting in a chair at home"
 ---
 
 I came close to destroying my life. For a long time, I couldn't fathom why I'd had so little regard for it.

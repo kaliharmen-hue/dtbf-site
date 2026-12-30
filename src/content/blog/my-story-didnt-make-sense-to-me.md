@@ -24,7 +24,7 @@ Their addictions made sense to me. Mine didn't.
 
 ## Connecting the dots
 
-When I wrote that first draft of my memoir, I wasn't setting out to analyse my childhood or search for psychological explanations. I wanted to tell my story and achieve a goal I'd set for myself in 2009.
+When I wrote that first draft of [my memoir](https://daretobreakfree.co.uk/memoir/), I wasn't setting out to analyse my childhood or search for psychological explanations. I wanted to tell my story and achieve a goal I'd set for myself in 2009.
 
 Getting it all down in a Word doc, with a beginning, middle and end, was hard enough. Editing it was something else entirely. Revision after revision, facing parts of my past when I wanted to do anything but. The deeper I dug, the more I remembered, making connections between events that had previously seemed unrelated.
 
@@ -34,11 +34,11 @@ Being the avid learner that I am, I also read books, attended webinars, listened
 
 Somewhere during all that, I came across Stephen Porges' Polyvagal Theory. I'd always been so focused on trying to understand myself through my thoughts, beliefs and behaviours that I'd paid relatively little attention to how my body was responding to the world around me.
 
-Learning about the concept of neuroception, how our nervous system picks up on cues of safety and danger without us necessarily being consciously aware of them, made me wonder just how much of my life I'd spent on high alert. What particularly interested me was how experiences from our past could influence what we perceived as a threat in the present.
+Learning about the concept of [neuroception](https://pmc.ncbi.nlm.nih.gov/articles/PMC9131189/), how our nervous system picks up on cues of safety and danger without us necessarily being consciously aware of them, made me wonder just how much of my life I'd spent on high alert. What particularly interested me was how experiences from our past could influence what we perceived as a threat in the present.
 
 This helped explain some of my disproportionate reactions to seemingly ordinary situations. As a passenger in a car, for example, I can find myself physically bracing for impact. It feels like the car alongside us is about to hit us when it's simply travelling in the next lane. This can happen when I sense something even slightly off with the driver. I'm reading every signal, from the tension in their jaw to the speed at which they adjust the heating controls, the deepening of their voice or even their silence if they usually chat.
 
-I was also exploring the work of psychiatrist Daniel Siegel and reading about the impact of childhood experiences on the developing brain. One study that particularly caught my attention looked at the brain activity of children exposed to violence at home. When shown angry faces, these children exhibited heightened activity in areas of the brain involved in responding to threat, a pattern that had also been observed in adults exposed to combat.
+I was also exploring the work of psychiatrist Daniel Siegel and reading about the impact of childhood experiences on the developing brain. [One study](https://doi.org/10.1016/j.cub.2011.10.015) that particularly caught my attention looked at the brain activity of children exposed to violence at home. When shown angry faces, these children exhibited heightened activity in areas of the brain involved in responding to threat, a pattern that had also been observed in adults exposed to combat.
 
 I'd thought little of the number of times I'd been whacked, often quite unexpectedly, for the most trivial of things when Mum was in a foul mood. Playing a wrong note on the piano or eating with my fork turned upwards rather than downwards. I'd never been beaten, though. This was just how parents of that generation disciplined their children, and I knew my parents had had it much worse. So that wasn't a problem, was it?
 
